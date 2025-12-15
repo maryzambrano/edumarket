@@ -1,0 +1,82 @@
+[
+  {
+    "nombre": "Kit Solar Educativo",
+    "descripcion": "Conjunto didáctico para aprender energía solar mediante piezas ensamblables y panel fotovoltaico funcional.",
+    "avatar": "https://plus.unsplash.com/premium_photo-1682124434028-fb3e26b9be74?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8RWR1Y2F0aW9uYWwlMjBTb2xhciUyMEtpdHxlbnwwfHwwfHx8MA%3D%3D",
+    "precio": 8500, 
+"categoria": "juguetes",
+"id": "1"
+  },
+  {
+    "nombre": "Libro Matemática 5° Grado",
+    "descripcion": "Manual completo con actividades progresivas, problemas y proyectos STEAM adaptados al nivel.",
+    "avatar": "https://images.unsplash.com/photo-1569997851406-472ce7b75c6c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzR8fG1hdGglMjBib29rfGVufDB8fDB8fHww",
+    "precio": 6200,
+"categoria": "libros",
+"id": "2"
+  },
+  {
+    "nombre": "Set de Bloques Didácticos",
+    "descripcion": "Piezas coloridas para construir figuras y desarrollar motricidad, lógica y pensamiento espacial.",
+    "avatar": "https://images.unsplash.com/photo-1680302833726-6641b2fd0610?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGVkdWNhdGlvbmFsJTIwYmxvY2tzfGVufDB8fDB8fHww",
+    "precio": 9500,
+"categoria": "juguetes",
+"id": "3"
+  },
+  {
+    "nombre": "Cuaderno de Actividades Creativas",
+    "descripcion": "Cuaderno ilustrado con desafíos artísticos, laberintos, recortes y propuestas de dibujo.",
+    "avatar": "https://images.unsplash.com/photo-1699347914926-19507156bb72?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "precio": 2300,
+"categoria": "libros",
+"id": "4"
+  },
+  {
+    "nombre": "Mini Robot Programable",
+    "descripcion": "Robot básico compatible con Arduino para iniciar a estudiantes en programación y electrónica.",
+    "avatar": "https://images.unsplash.com/photo-1674544362969-a4269ef0ea69?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "precio": 15500,
+"categoria": "juguetes",
+"id": "5"
+  },
+  {
+    "nombre": "Juego Sensorial Montessori",
+    "descripcion": "Material multisensorial diseñado para desarrollar percepción táctil, orden y clasificación.",
+    "avatar": "https://media.istockphoto.com/id/529400494/photo/child-playing-with-wooden-pathfinder-toy-board.jpg?s=1024x1024&w=is&k=20&c=5DVNL7Okg4QdFC8C0Mm5INgW21sjyJSoSsNPRVrzPNQ=",
+    "precio": 7800,
+"categoria": "juguetes",
+"id": "6"
+  },
+  {
+    "nombre": "Kit de Electrónica Básica",
+    "descripcion": "Incluye leds, resistencias, cables y protoboard para proyectos iniciales de circuitos escolares.",
+    "avatar": "https://plus.unsplash.com/premium_photo-1723773730761-31c37be2e8c1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZWxlY3Ryb25pY3MlMjBraXR8ZW58MHx8MHx8fDA%3D",
+    "precio": 11200,
+"categoria": "electrónica",
+"id": "7"
+  },
+  {
+    "nombre": "Libro Experimentos de Ciencia",
+    "descripcion": "Guía con experimentos sencillos y seguros para ferias científicas y proyectos escolares.",
+    "avatar": "https://plus.unsplash.com/premium_photo-1661438261224-167b82f3b871?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZXhwZXJpbWVudCUyMGJvb2t8ZW58MHx8MHx8fDA%3D",
+    "precio": 5400,
+"categoria": "libros",
+"id": "8"
+  },
+  {
+    "nombre": "Set de Tarjetas de Lectoescritura",
+    "descripcion": "Tarjetas con sílabas, palabras e imágenes para ejercicios de lectura en primaria.",
+    "avatar": "https://images.unsplash.com/photo-1757932520543-1806e2911cd8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fHJlYWRpbmclMjBhbmQlMjB3cml0aW5nJTIwY2FyZHN8ZW58MHx8MHx8fDA%3D",
+    "precio": 3200,
+"categoria": "material escolar",
+"id": "9"
+  },
+  {
+    "nombre": "Juego de Construcción STEM",
+    "descripcion": "Kit de piezas mecánicas y conectores para construir modelos sencillos de máquinas.",
+    "avatar": "https://plus.unsplash.com/premium_photo-1682124436940-4f3739d0dc63?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8U1RFTSUyMGNvbnN0cnVjdGlvbnxlbnwwfHwwfHx8MA%3D%3D",
+    "precio": 11800,
+"categoria": "juguetes",
+"id": "10"
+  }
+]
